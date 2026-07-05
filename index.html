@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Widerruf erklären | LLOJ Toys - BrickCare</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="container">
+            <h1>Widerruf erklären</h1>
+        <p class="description">
+            Bitte füllen Sie die folgenden Felder aus, um Ihren Widerruf verbindlich zu erklären.
+        </p>
+
+        
+        <form id="widerrufForm" method="POST" action="">
+            <label for="name">Vor- und Nachname</label>
+            <input type="text" id="name" name="name" required placeholder="Max Mustermann">
+
+            <label for="order">Bestell- oder Vertragsnummer</label>
+            <input type="text" id="order" name="order" required placeholder="z. B. 123456789">
+
+            <label for="email">Ihre E-Mail-Adresse (für die Bestätigung)</label>
+            <input type="email" id="email" name="email" required placeholder="max@beispiel.de">
+
+            <input type="hidden" name="token" value="b1037d39783c1cdc184c5dd9dc0f21c1a296c130d4cb20b5d708f5fee824eaa2">
+            <!-- Honeypot -->
+            <input type="text" name="website" class="visually-hidden" tabindex="-1" autocomplete="off">
+
+            <button type="submit">Widerruf jetzt verbindlich absenden</button>
+        </form>
+    </div>
+
+<footer>
+    &copy; 2026 LLOJ Toys - BrickCare | 
+    <a Impressum</a> | 
+    <a Datenschutz</a>
+</footer>
+
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
